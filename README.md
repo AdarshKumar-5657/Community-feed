@@ -254,3 +254,5 @@ This demonstrates being "AI-Native, not AI-Dependent" - using AI for speed but u
 ---
 
 **Note**: This is a frontend prototype. For a production deployment, you would need to implement the Django backend with DRF, set up a PostgreSQL database, implement the endpoints described above, and deploy both frontend and backend to a cloud platform.
+#   C o m m u n i t y - f e e d  
+ 
